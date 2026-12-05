@@ -1,12 +1,12 @@
 {
   "known_show_slugs": [
-    "pre-fall-2027-menswear/mm6-maison-martin-margiela",
     "pre-fall-2027/a-l-c",
     "pre-fall-2027/alberta-ferretti",
     "pre-fall-2027/alexander-mcqueen",
     "pre-fall-2027/baum-und-pferdgarten",
     "pre-fall-2027/casablanca",
     "pre-fall-2027/chanel",
+    "pre-fall-2027/christian-dior",
     "pre-fall-2027/cinq-a-sept",
     "pre-fall-2027/diesel",
     "pre-fall-2027/dolce-gabbana",
@@ -14,6 +14,8 @@
     "pre-fall-2027/erdem",
     "pre-fall-2027/etro",
     "pre-fall-2027/frederick-anderson",
+    "pre-fall-2027/jamiehaller",
+    "pre-fall-2027/kallmeyer",
     "pre-fall-2027/kenzo",
     "pre-fall-2027/la-doublej",
     "pre-fall-2027/lafayette-148",
@@ -26,10 +28,14 @@
     "pre-fall-2027/ralph-lauren",
     "pre-fall-2027/roberto-cavalli",
     "pre-fall-2027/sally-lapointe",
+    "pre-fall-2027/sea",
     "pre-fall-2027/stella-mccartney",
     "pre-fall-2027/stine-goya",
     "pre-fall-2027/the-garment",
+    "pre-fall-2027/ulla-johnson",
     "pre-fall-2027/veronica-beard",
-    "pre-fall-2027/victoria-beckham"
+    "pre-fall-2027/victoria-beckham",
+    "pre-fall-2027/yigal-azrouel",
+    "resort-2027/co"
   ]
 }
